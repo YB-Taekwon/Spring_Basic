@@ -1,5 +1,6 @@
 package com.ian.springbasic.config;
 
+import com.ian.springbasic.aop.TimeTraceAop;
 import com.ian.springbasic.repository.MemberRepository;
 import com.ian.springbasic.service.MemberService;
 import org.springframework.context.annotation.Bean;
