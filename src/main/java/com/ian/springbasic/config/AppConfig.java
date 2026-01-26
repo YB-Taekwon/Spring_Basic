@@ -1,8 +1,7 @@
 package com.ian.springbasic.config;
 
-import com.ian.springbasic.repository.JdbcMemberRepository;
+import com.ian.springbasic.repository.JdbcTemplateMemberRepository;
 import com.ian.springbasic.repository.MemberRepository;
-import com.ian.springbasic.repository.MemoryMemberRepository;
 import com.ian.springbasic.service.MemberService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.annotation.Bean;
@@ -23,7 +22,8 @@ public class AppConfig {
     @Bean
     public MemberRepository memberRepository() {
 //        return new MemoryMemberRepository();
-        return new JdbcMemberRepository(dataSource);
+//        return new JdbcMemberRepository(dataSource);
+        return new JdbcTemplateMemberRepository(dataSource);
     }
 
     @Bean
